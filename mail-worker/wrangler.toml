@@ -6,14 +6,14 @@ keep_vars = true
 [observability]
 enabled = true
 
-#[[d1_databases]]
-#binding = "db"			# D1 binding name; do not change
-#database_name = ""		# D1 database name
-#database_id = ""		# D1 database id
+[[d1_databases]]
+binding = "db"
+database_name = "cloud-mail-db"
+database_id = "f1189d0f-a5a1-44be-847c-77c5e9b2257a"
 
-#[[kv_namespaces]]
-#binding = "kv"			# KV binding name; do not change
-#id = ""					# KV namespace id
+[[kv_namespaces]]
+binding = "kv"
+id = "55463cbf59cb4c9aac1f5b4758893cdc"
 
 #[[r2_buckets]]
 #binding = "r2"			# R2 binding name; do not change
